@@ -1,4 +1,4 @@
-# Project and Employee Management System
+#Employee and Project  Management System
 
 A full-stack web application to manage employees, projects, task assignments, attendance, leaves, and reporting.
 
